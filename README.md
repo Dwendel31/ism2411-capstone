@@ -1,5 +1,5 @@
 Small-Business Loan Portfolio Analysis
-
+YouTube video: Add your public YouTube link here.
 Course: ISM 2411 – Python for Business
 Project: Module 16 Capstone Project
 Dataset Category: Finance · Economics
@@ -59,4 +59,3 @@ ChatGPT was used as a reference tool for Python syntax, Pandas functions, Matplo
 
 Project Presentation
 
-YouTube video: Add your public YouTube link here.
