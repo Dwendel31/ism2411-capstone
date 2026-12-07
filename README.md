@@ -1,5 +1,5 @@
 Small-Business Loan Portfolio Analysis
-YouTube video: Add your public YouTube link here.
+YouTube video: https://youtu.be/6xQZSibylqk
 Course: ISM 2411 – Python for Business
 Project: Module 16 Capstone Project
 Dataset Category: Finance · Economics
